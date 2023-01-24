@@ -1,5 +1,8 @@
-In Kanban board format: only need 2 to pass, then can do the other ones in any order, but I will need 4 CRUD for greenlight
-Projects: CRUD (req) (only project owner can CRUD)
+## In Kanban board format: 
+
+# Projects: 
+CRUD (required) 
+* (only project owner can CRUD)
 Tasks: CRUD (req) (any logged in user can CRUD)
 Teams: CRD (many-to-many relationships with projects and users) (req for greenlight)
 V2 add in relationship 
