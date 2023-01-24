@@ -27,6 +27,7 @@ Add in relationships and commenting
 
 ## V3: 
 Improve display features and expand task dependencies
+* Side bar to view teams and projects
 * Add drag and drop for Kanban board
 * Add list display format of the Kanban board
 * Add functionality for start and end times and length of task
