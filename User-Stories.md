@@ -153,32 +153,32 @@
 
 ### Create Team Membership
 
-* As a logged in user, if I want to join a project, I need to join a team before being able to interact with the tasks and comments.
-  * When I'm on the `/projects/:projectId/join` page:
+* As a logged in user, if I want to work on projects and tasks, I need to join a team before being able to interact with the tasks.
+  * When I'm on the `/teams/:teamId` page:
     * I can join any team, there are not restrictions on which teams I can join, I do not need anyone's permission to join a team:
-      * So that I can interact with tasks and comments within the project.
+      * So that I can interact with tasks within the project.
 
 
 ### Viewing Teams Members
 
-* As a logged in user, I want to view all of my team mate working on a project with me
-  * When I'm on the `/project/:projectId/` page:
-    * I can view all of my team members
-      * So that I can get to know my team I am working with.
+* As a logged in user, I want to view all of my teammates working on a project
+  * When I'm on the `/project/:projectId`, `/teams`, or `/teams/:teamId` page:
+    * I can view all of the team members
+      * So that I can get to know my team I am working with and who is working on other teams.
 
 
 ### Assigning Tasks to Team Members
 * As a logged in user and member of a team, I can assign tasks to team members on my project
-  * When I'm on the `/project/:projectId/task/:taskId/edit` page:
-    * I can select a team member for a task from a drop down list
+  * When I'm on the `/project/:projectId` page:
+    * I can select a team member for a task from a drop down list if they are a member of the associated team
       * So that I can be productive with my team and split tasks effectively.
 
 
 ### Deleting Your Team Membership
 
 * As a logged in user, if I decide I no longer want to be part of a team, I can leave the team
-  * When I'm on the `/project/:projectId/leave`:
-    * I can click "Leave Project & Team" to lose access to team membership of that project.
+  * When I'm on the `/profile`:
+    * I can click "Leave Team" to lose access to team membership of that project.
       * If I realize I do not want to be part of that team
 
 ##
