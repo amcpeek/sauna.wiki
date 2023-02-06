@@ -1,7 +1,3 @@
-## Database Schema MVP:
-![](https://github.com/amcpeek/guava/blob/main/guava-db-diagram-v1.png)
+## Database Schema:
+![](https://github.com/amcpeek/sauna/blob/main/imagesGithub/saunaDatabaseSchema.png)
 
-#
-
-## Database Schema Goal:
-![](https://github.com/amcpeek/guava/blob/main/guava-db-diagram-v2.png)
