@@ -23,6 +23,7 @@
 * Associated projects and tasks are deleted
 
 # Memberships:
+* CRD
 * Memberships are associated only with teams
 * Any member can join or leave any team (create and delete)
 * Members cannot invite or delete other members memberships
